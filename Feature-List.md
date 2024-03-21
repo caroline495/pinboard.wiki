@@ -1,6 +1,6 @@
 # Feature List
 
-Pinboard is a Pinterest clone - a social media application that allows users to pin pictures/video from around the internet as well as create their own pins, and then organize pins into boards. Users are able to view and save other users' boards and pins, and comment/share pins. 
+Pinboard is a Pinterest clone - a social media application that allows users to pin pictures/video from around the internet as well as create their own pins, and then organize pins into boards. Users are able to view/save other users' boards and pins, follow other users, and comment/share pins. 
 
 ### 1. Hosting (04/01/2024)
 
