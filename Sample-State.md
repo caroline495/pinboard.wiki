@@ -1,7 +1,7 @@
 ```js
 {
-	entities: {
-		users: {
+    entities: {
+	users: {
             1: {
                 id: 1,
                 username:"greenyogi",
@@ -15,7 +15,7 @@
                 username: "liz_in_texas"
             }
         },
-		pins: {
+	pins: {
             1: {
                 id: 1,
                 creatorId: 1,
@@ -57,17 +57,17 @@
                 followedId: 1
             }
         }
-	},
-	session: {
-		currentUser: 1
-	},
-	ui: {
-		modalOpen: true
-	},
-	errors: {
-		userErrors: [],
-		sessionErrors: [],
-		postErrors: []
-	}
+    },
+    session: {
+	currentUser: 1
+    },
+    ui: {
+	modalOpen: true
+    },
+    errors: {
+	userErrors: [],
+	sessionErrors: [],
+	postErrors: []
+    }
 }
 ```
