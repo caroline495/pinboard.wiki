@@ -46,7 +46,7 @@
 |------------------|----------|-------------------------------|
 |`id`              |bigint    |not null, primary key          |
 |`creator_id`      |bigint    |not null, indexed, foreign key |
-|`description `    |string    |not null                       |
+|`description `    |string    |                       |
 |`name`            |string    |not null, indexed              |
 |`private`         |boolean   |not null                       |
 |`created_at`      |datetime  |not null                       |
