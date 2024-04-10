@@ -24,9 +24,9 @@
 |------------------|----------|-------------------------------|
 |`id`              |bigint    |not null, primary key          |
 |`creator_id`      |bigint    |not null, indexed, foreign key |
-|`description`     |string    |not null                       |
-|`title`           |string    |not null, indexed              |
-|`link`            |string    |not null                       |
+|`description`     |string    |                       |
+|`title`           |string    |indexed              |
+|`link`            |string    |                       |
 |`board_id`        |bigint    |not null, foreign key          |
 |`tagged_topics`   |string    |not null,                      |
 |`created_at`      |datetime  |not null                       |
