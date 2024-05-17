@@ -24,9 +24,9 @@
 |------------------|----------|-------------------------------|
 |`id`              |bigint    |not null, primary key          |
 |`creator_id`      |bigint    |not null, indexed, foreign key |
-|`description`     |string    |                       |
-|`title`           |string    |indexed              |
-|`link`            |string    |                       |
+|`description`     |string    |                               |
+|`title`           |string    |indexed                        |
+|`link`            |string    |                               |
 |`board_id`        |bigint    |not null, foreign key          |
 |`tagged_topics`   |string    |not null,                      |
 |`created_at`      |datetime  |not null                       |
@@ -46,9 +46,9 @@
 |------------------|----------|-------------------------------|
 |`id`              |bigint    |not null, primary key          |
 |`creator_id`      |bigint    |not null, indexed, foreign key |
-|`description `    |string    |                       |
+|`description`     |string    |                               |
 |`name`            |string    |not null, indexed              |
-|`private`         |boolean   |not null                       |
+|`private_mode`    |boolean   |not null                       |
 |`created_at`      |datetime  |not null                       |
 |`updated_at`      |datetime  |not null                       |
 
