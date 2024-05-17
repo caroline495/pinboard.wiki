@@ -2,7 +2,7 @@ Welcome to the pinboard wiki!
 
 # Pinboard Design Documents
 
-[Placeholder for Pinboard live](google.com)
+[Pinboard live](https://pin-board-8f19ce7d10cc.herokuapp.com/)
 
 * [Feature List](https://github.com/caroline495/pinboard/wiki/Feature-List)
 * [Schema](https://github.com/caroline495/pinboard/wiki/Schema)
