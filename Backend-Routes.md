@@ -1,4 +1,9 @@
-# API Endpoints
+# Backend Routes
+
+## HTML
+* `GET /` - `StaticPagesController#FrontendIndex` - allow backend to serve compiled frontend HTML
+
+## API Endpoints
 
 ### `users`
 * `GET /api/users` - return user information, including on pins and boards
