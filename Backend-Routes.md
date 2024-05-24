@@ -24,6 +24,3 @@
 * `POST /api/boards` - create a new board
 * `PATCH /api/boards/:id` - edit a board
 * `DELETE /api/boards/:id` - delete a board
-### `follows`
-* `POST /api/follows` - follow a user
-* `DELETE /api/follows/:id` - unfollow a user
