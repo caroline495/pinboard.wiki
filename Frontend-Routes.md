@@ -1,29 +1,22 @@
 # Frontend Routes
 
 * `/`
-  * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/feed`
+  * `HomePage`
   * `PinIndex`
     * `PinIndexItem`
-* `/users/:userId`
-  * `ProfileComponent`
+* `/pin-creation-tool`
+  * `PinForm`
+* `/:username`
+  * `UserProfile`
   * `BoardIndex`
     * `BoardIndexItem`
-* `/users/:boardId`
-  * `BoardShow`
+* `/:username/_created`
   * `PinIndex`
     * `PinIndexItem`
-* `/pins/new`
-  * `PinForm`
+* `/:username/_saved`
+  * `BoardIndex`
+    * `BoardIndexItem`
 * `/pins/:pinId`
-  * `PinShow`
-* `/pins/:pinId/edit`
-  * `PinForm`
-* `/boards/new`
-  * `BoardForm`
-* `/boards/:boardId/edit`
-  * `BoardForm`
+  * `PinPage`
+* `/boards/:boardId`
+  * `BoardPage`
